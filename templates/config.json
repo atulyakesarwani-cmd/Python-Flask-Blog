@@ -1,0 +1,16 @@
+{
+  "params":
+  {
+    "local_server": "True",
+    "local_uri": "mysql://root:@localhost/atulya_ki_blog",
+    "prod_uri": "mysql://root:@localhost/atulya_ki_blog",
+    "fb_url":"facebook.com/atulya_ki_blog",
+    "tw_url":"twitter.com/atulya_ki_blog",
+    "gh_url":"githiub.com/atulya_ki_blog"
+  }
+
+
+
+
+
+}

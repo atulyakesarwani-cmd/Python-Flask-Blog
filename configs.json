@@ -1,0 +1,26 @@
+{
+  "params":
+  {
+    "local_server": "True",
+    "local_uri": "mysql://root:@localhost/atulya_ki_blog",
+    "prod_uri": "mysql://root:@localhost/atulya_ki_blog",
+    "fb_url":"facebook.com/atulya_ki_blog",
+    "tw_url":"twitter.com/atulya_ki_blog",
+    "gh_url":"githiub.com/atulya_ki_blog",
+    "blog_name":"atulya_ki_blog",
+    "tag_line":"a blog like by programmers",
+    "gmail-user": "atulyakesarwani@gmail.com",
+    "gmail-password": "hduu bgrl gwuw wnmv",
+    "about_text": "Hi my name is Atulya and I created this blog website",
+    "no_of_posts": 3,
+    "admin_user": "atulyakesarwani@gmail.com",
+    "admin_password": "subscribenow",
+    "upload_location": "C:\\Users\\Dell\\PycharmProjects\\FlaskProject\\static"
+
+  }
+
+
+
+
+
+}
